@@ -1,0 +1,12 @@
+[package]
+name = "fieldservice-metrics-rust"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "fieldservice_metrics"
+path = "src/field_service_metrics.rs"
+
+[[bin]]
+name = "fieldservice-metrics"
+path = "src/main.rs"
